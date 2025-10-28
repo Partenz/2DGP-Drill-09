@@ -4,7 +4,6 @@ import game_world
 from boy import Boy
 from grass import Grass
 
-
 # Game object class here
 
 
