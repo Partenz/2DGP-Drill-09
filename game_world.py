@@ -19,7 +19,7 @@ def render():
 
 def remove_object(o):
     for layer in world:
-        if o in world:
+        if o in layer:
             layer.remove(o)
             return
 
