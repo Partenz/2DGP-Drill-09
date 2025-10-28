@@ -1,5 +1,5 @@
 # world[0] : 맨 뒤 잔디 layer
-# world[1] : 주인공 layer
+# world[1] : 주인공 layer, 축구공 layer
 # world[2] : 맨 앞 잔디 layer
 world = [[],[],[]]
 
