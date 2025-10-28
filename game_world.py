@@ -1,6 +1,7 @@
-# world[0] : 가장 낮은 계층 layer
-# world[1] : 그 다음 계층 layer
-world = [[],[]]
+# world[0] : 맨 뒤 잔디 layer
+# world[1] : 주인공 layer
+# world[2] : 맨 앞 잔디 layer
+world = [[],[],[]]
 
 def add_object(o, depth=0):
     world[depth].append(o)
